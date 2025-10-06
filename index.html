@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOWOROOM</title>
+    <link href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav">
+        <div class="wrap">
+            <h1><a href="#" class="logo">WOWOROOM</a></h1>
+            <span class="material-icons nav-menu-toggle">menu</span>
+            <ul class="nav-menu">
+                <li><a href="#advantages">床墊優勢</a></li>
+                <li><a href="#recommendation">好評推薦</a></li>
+                <li><a href="#transport-step">運送方式</a></li>
+                <li><a href="#order-form">立即預訂</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="wrap" id="advantages">
+        <div class="banner">
+            <h2 class="banner-text">窩窩家居<br>跟您一起品味生活</h2>
+        </div>
+        <h3 class="section-title">床墊優勢</h3>
+        <ul class="advantages">
+            <li>
+                <img src="img/advantage-1.png" class="advantage-img" alt="環保原木料">
+                <p class="advantage-text">環保原木料</p>
+            </li>
+            <li>
+                <img src="img/advantage-2.png" class="advantage-img" alt="好收納">
+                <p class="advantage-text">好收納</p>
+            </li>
+            <li>
+                <img src="img/advantage-3.png" class="advantage-img" alt="好組裝">
+                <p class="advantage-text">好組裝</p>
+            </li>
+        </ul>
+    </section>
+    <section class="comparison">
+        <div class="wrap">
+            <h3 class="section-title">
+            家具比較
+            </h3>
+            <div class="overflow-wrap">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>窩窩系統模組家具</th>
+                            <th class="text-muted">組合家具</th>
+                            <th class="text-muted">實木家具</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>可單人自行組裝</td>
+                            <td><span class="material-icons">done</span></td>
+                            <td class="text-muted">不一定</td>
+                            <td class="text-muted">不一定</td>
+                        </tr>
+                        <tr>
+                            <td>可多次重複拆裝</td>
+                            <td><span class="material-icons">done</span></td>
+                            <td class="text-muted">不一定</td>
+                            <td class="text-muted">不一定</td>
+                        </tr>
+                        <tr>
+                            <td>床墊規格彈性大</td>
+                            <td><span class="material-icons">done</span></td>
+                            <td class="text-muted">不一定</td>
+                            <td class="text-muted">不一定</td>
+                        </tr>
+                        <tr>
+                            <td>材質可長久使用</td>
+                            <td><span class="material-icons">done</span></td>
+                            <td class="text-muted">不一定</td>
+                            <td><span class="material-icons">done</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section class="recommendation" id="recommendation">
+        <div class="wrap">
+            <h3 class="section-title">
+            好評推薦
+            </h3>
+            <div class="recommendation-list overflow-wrap">
+                <ul class="upper-list"></ul>
+                <ul class="lower-list"></ul>
+            </div>
+        </div>
+    </section>
+    <section class="transport-step" id="transport-step">
+        <h3 class="section-title">運送方式</h3>
+        <ul class="transport-step-intro">
+            <li class="transport-step-card">
+                <div class="card-icon">
+                    <span class="material-icons">shopping_cart</span>
+                </div>
+                <p class="step-title">STEP.1</p>
+                <p>選購心儀商品</p>
+            </li>
+            <li class="transport-step-card">
+                <div class="card-icon">
+                    <span class="material-icons">format_list_bulleted</span>
+                </div>
+                <p class="step-title">STEP.2</p>
+                <p>填寫預訂資料</p>
+            </li>
+            <li class="transport-step-card">
+                <div class="card-icon">
+                    <span class="material-icons">local_post_office</span>
+                </div>
+                <p class="step-title">STEP.3</p>
+                <p>收到付款資訊</p>
+            </li>
+            <li class="transport-step-card">
+                <div class="card-icon">
+                    <span class="material-icons">done</span>
+                </div>
+                <p class="step-title">STEP.4</p>
+                <p>付款完成，等待商品</p>
+            </li>
+        </ul>
+    </section>
+    <section class="product-list wrap" id="products">
+        <select name="" class="product-filter">
+            <option value="" selected>全部</option>
+        </select>
+        <ul class="list"></ul>
+    </section>
+    <section class="cart-list" id="cart">
+        <h3 class="section-title">
+        我的購物車
+        </h3>
+        <div class="overflow-wrap position-relative">
+            <div class="cart-mask disabled">
+                <p>購物車內沒有任何商品，去<a href="#products">逛逛</a>吧！</p>
+            </div>
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th width="40%" class="text-start">
+                        品項</th>
+                        <th width="15%" class="text-end">
+                        單價</th>
+                        <th width="15%" class="text-end">
+                        數量</th>
+                        <th width="15%" class="text-end">
+                        金額</th>
+                        <th width="15%" class="text-end">
+                        刪除</th>
+                    </tr>
+                </thead>
+                <tbody class="list"></tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">
+                            <button class="remove-all-btn">刪除所有品項</button>
+                        </td>
+                        <td class="text-end">
+                            <p>總金額</p>
+                        </td>
+                        <td colspan="2" class="text-end">
+                            NT$ <span class="cart-total"></span>
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </section>
+    <section class="order" id="order-form">
+        <h3 class="section-title">
+        填寫預訂資料
+        </h3>
+        <div class="info-generator">
+            <p>嫌填表單太麻煩嗎？
+            <button type="button" class="create-info-btn">一鍵生成假資料</button>
+            </p>
+        </div>
+        <form action="" class="order-form">
+            <div class="form-group">
+                <label for="name" class="form-label">姓名</label>
+                <div class="form-input-wrap">
+                    <input
+                        id="name" type="text"
+                        placeholder="請輸入收件人姓名"
+                        class="form-input">
+                    <p class="message" data-message="name"></p>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="tel" class="form-label">手機</label>
+                <div class="form-input-wrap">
+                    <input
+                        id="tel" type="tel" inputmode="numeric"
+                        placeholder="請輸入收件人手機"
+                        class="form-input">
+                    <p class="message" data-message="tel"></p>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email" class="form-label">電子信箱</label>
+                <div class="form-input-wrap">
+                    <input
+                        id="email" type="email"
+                        placeholder="請輸入收件人電子信箱"
+                        class="form-input">
+                    <p class="message" data-message="email"></p>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="address" class="form-label">寄送地址</label>
+                <div class="form-input-wrap">
+                    <input
+                        id="address" type="text"
+                        placeholder="請輸入收件人地址"
+                        class="form-input">
+                    <p class="message" data-message="address"></p>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="payment" class="form-label">交易方式</label>
+                <div class="form-input-wrap">
+                    <select id="payment" class="form-input">
+                        <option value="ATM">ATM</option>
+                        <option value="信用卡">信用卡</option>
+                        <option value="超商代碼付款">超商代碼付款</option>
+                    </select>
+                </div>
+            </div>
+            <input type="submit" value="送出預訂資料" class="order-submit-btn">
+        </form>
+    </section>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/validate.js/0.13.1/validate.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/animation/animation.js"></script>
+    <script type="module" src="js/animation/sweetalert.js"></script>
+    <script type="module" src="js/configuration/api.js"></script>
+    <script type="module" src="js/index.js"></script>
+</body>
+</html>
